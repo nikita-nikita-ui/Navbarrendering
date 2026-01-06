@@ -1,0 +1,89 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #1a1a1a; /* Deep Bold Charcoal */
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo Styling with Zoom Effect */
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #00d4ff; /* Electric Blue */
+  cursor: pointer;
+  transition: transform 0.3s ease; /* Zoom transition */
+}
+
+.logo:hover {
+  transform: scale(1.1); /* Zoom-in effect */
+  text-shadow: 0 0 10px #00d4ff;
+}
+/* Nav links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+/* Individual Link Style */
+.nav-item {
+  margin-left: 30px;      /* Gap between links */
+  color: #ffffff;         /* White color */
+  font-weight: 700;       /* Bold */
+  font-size: 1.2rem;      /* Large size */
+  text-decoration: none;
+  position: relative;     /* Animation ke liye zaroori hai */
+  transition: color 0.3s ease;
+}
+
+/* HOVER ANIMATION: Zoom + Color change */
+.nav-item:hover {
+  color: #d1d1d1;         /* Hover par thoda light grey/silver */
+  transform: scale(1.1);  /* Halka sa zoom in */
+}
+
+/* ADVANCED EFFECT: Bottom Line Animation */
+.nav-item::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #6c63ff; /* Purple line on hover */
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover::after {
+  width: 100%;            /* Line side se expand hogi */
+}
+
+/* Right side items */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* AdminButton Container (Zoom effect) */
+.nav-right > * {
+  transition: transform 0.3s ease;
+}
+
+.nav-right > *:hover {
+  transform: scale(1.08); /* Halk sa zoom-in button ke liye */
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+}

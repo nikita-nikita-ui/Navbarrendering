@@ -1,0 +1,120 @@
+/* Color Palette Variables for consistency */
+:root {
+  --primary: #6c63ff;      /* Vibrant Indigo */
+  --primary-hover: #554dfa;
+  --bg-light: #f8f9fc;     /* Soft Slate background */
+  --text-dark: #2d3436;
+  --white: #8164a1;
+  --shadow: 0 10px 30px rgba(108, 99, 255, 0.15);
+}
+
+body {
+  margin: 0;
+  border: 3px solid #121213;
+  background: linear-gradient(135deg, #ca9ec1, #3d4480);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Soft shadow for depth */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.admin-btn {
+  padding: 10px 24px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50px; /* Rounded pill shape is more modern */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy effect */
+  box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3);
+}
+
+/* ZOOM IN/OUT EFFECT FOR BUTTON */
+.admin-btn:hover {
+  transform: scale(1.1); /* Zoom In */
+  background: var(--primary-hover);
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.4);
+}
+
+.admin-btn:active {
+  transform: scale(0.95); /* Zoom Out when clicked */
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f8f9fc 0%, #eef0ff 100%);
+}
+
+.hero-img img {
+  width: 250px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.5s ease;
+  border-color: #554dfa;
+}
+
+.hero-img img:hover {
+  transform: translateY(-10px); /* Floats up slightly */
+   border-radius: 23px;
+  border-color: #8e2de2;
+}
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding: 50px;
+  background-color: #f0f2f5; /* Light background taaki cards pop ho skein */
+ 
+}
+
+.card {
+  width: 250px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Gradient: Purple to Skyblue */
+  background: linear-gradient(135deg, #8e2de2, #4facfe); 
+  
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  
+  /* Smooth transition for the "Pop-up" effect */
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  
+  /* Subtle shadow for depth */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  
+}
+
+/* HOVER EFFECT: Pop-up + Glow */
+.card:hover {
+  transform: translateY(-15px) scale(1.05); /* Upar uthega aur thoda bada hoga */
+  
+  /* Bright shadow to give a "Glow" effect */
+  box-shadow: 0 20px 40px rgba(79, 172, 254, 0.4); 
+  
+  /* Optional: Gradient thoda shift hoga hover pr */
+  background: linear-gradient(135deg, #9d50bb, #6e48aa);
+  border-bottom: #6e48aa;
+}
+
+/* Jab user click karega toh halka sa dabega (Active state) */
+.card:active {
+  transform: translateY(-5px) scale(0.98);
+}
